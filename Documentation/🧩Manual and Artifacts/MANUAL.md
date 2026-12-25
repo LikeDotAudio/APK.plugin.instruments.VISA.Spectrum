@@ -63,5 +63,5 @@ The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 ## Limits
 
 - HPE4411A, N9340B and N9342CN have `.komand` tables. The other models borrow the N9340B table.
-- The range figures in the `.gui` files come from data sheets and are marked unverified.
+- The range figures in the `.gui` files come from data sheets. The files mark them as unverified.
 - The N9340B debug commands answer with a binary frame.
